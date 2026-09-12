@@ -1,4 +1,4 @@
-# 🦠 COVID-19 Mortality — What Actually Drives It?
+# 🦠 COVID-19 Mortality - What Actually Drives It?
 
 A data-analysis project investigating the drivers of **COVID-19 mortality** across countries. It starts from a provocative hypothesis about smoking and ends with a more nuanced, data-backed conclusion.
 
@@ -8,7 +8,7 @@ Uses **pandas** for wrangling, **plotly / seaborn** for visualization, **folium*
 
 ## ❓ The question
 
-> **Did smoking contribute to higher COVID-19 case counts and mortality?** And more broadly — what factors best explain a country's mortality rate?
+> **Did smoking contribute to higher COVID-19 case counts and mortality?** And more broadly - what factors best explain a country's mortality rate?
 
 ---
 
@@ -25,7 +25,7 @@ Uses **pandas** for wrangling, **plotly / seaborn** for visualization, **folium*
 
 - 🌎 **North America (largely the USA) dominates total case counts**, well above other continents; Asia also saw very high case volumes.
 - 🧮 **Case count and mortality rate broadly move together**, but the relationship is far from clean.
-- 🚬 **Smoking has only a slight positive correlation with mortality** — present, but minor. Notably, **no North American country appears in the top-20 mortality-rate list**, which weakens the smoking story.
+- 🚬 **Smoking has only a slight positive correlation with mortality** - present, but minor. Notably, **no North American country appears in the top-20 mortality-rate list**, which weakens the smoking story.
 - 👵 **Age is the far stronger driver.** The analysis concludes that population age structure explains mortality much better than smoking rate.
 
 > Conclusion: the intuitive "smoking → more deaths" hypothesis holds only weakly; **age is the dominant factor** in COVID-19 mortality across countries.
@@ -45,7 +45,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/covid_mortality_analysis.ipynb
 ```
 
-> Outputs were cleared to keep the notebook lightweight — run the cells to regenerate the charts and maps.
+> Outputs were cleared to keep the notebook lightweight - run the cells to regenerate the charts and maps.
 
 ---
 
